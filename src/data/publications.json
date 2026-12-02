@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-11-01",
+ "retrieved": "2026-12-02",
  "items": [
   {
    "title": "A culture worth growing: building Australia’s LGBTQIA+ Microbiology Network",
@@ -18,6 +18,38 @@
     "Vyas HKN",
     "Pritchard J",
     "Ryan F"
+   ],
+   "cites": 0
+  },
+  {
+   "title": "A randomised, placebo-controlled study to assess whether antibiotic-mediated disruption of the gut microbiota impairs BCG-induced specific and non-specific immunity in young, healthy adults: protocol for the Antibiotics and Vaccine Immune Responses Study (AVIRS)",
+   "year": 2026,
+   "journal": "BMJ Open",
+   "doi": "10.1136/bmjopen-2026-126924",
+   "preprint": false,
+   "authors": [
+    "Stevens NE",
+    "Botten R",
+    "Geake JB",
+    "Eden GL",
+    "Lo WK",
+    "Inauen J",
+    "Solujic J",
+    "Sawka A",
+    "Yelland LN",
+    "Reid EW",
+    "Shaw M",
+    "Zhu X",
+    "Tam TK",
+    "Jeon H",
+    "Amenyogbe N",
+    "Lynn MA",
+    "Ryan FJ",
+    "Feng CG",
+    "Britton WJ",
+    "Kollmann TR",
+    "Barry SE",
+    "Lynn DJ"
    ],
    "cites": 0
   },
@@ -129,7 +161,7 @@
     "Ryan FJ",
     "Wardill HR"
    ],
-   "cites": 3
+   "cites": 4
   },
   {
    "title": "The gut–heart axis in cardio-oncology",
@@ -217,7 +249,7 @@
     "Taylor SL",
     "Grundy L"
    ],
-   "cites": 3
+   "cites": 6
   },
   {
    "title": "Bifidobacteria support optimal infant vaccine responses",
@@ -251,7 +283,7 @@
     "Marshall HS",
     "Lynn DJ"
    ],
-   "cites": 54
+   "cites": 73
   },
   {
    "title": "DNA hydroxy methylases Tet1 and Tet2 regulate bone aging and bone marrow stromal cell metabolism through the IGF-1/mTOR signaling axis",
@@ -291,7 +323,7 @@
     "van der Velden WJFM",
     "Blijlevens NMA"
    ],
-   "cites": 2
+   "cites": 7
   },
   {
    "title": "TaxSEA: rapid interpretation of microbiome alterations using taxon set enrichment analysis and public databases",
@@ -306,7 +338,7 @@
     "Walsh CJ",
     "Ryan FJ"
    ],
-   "cites": 4
+   "cites": 5
   },
   {
    "title": "The role of the gut microbiota in regulating responses to vaccination: current knowledge and future directions",
@@ -319,7 +351,7 @@
     "Ryan FJ",
     "Lynn DJ"
    ],
-   "cites": 21
+   "cites": 27
   },
   {
    "title": "Peroxisomal β-oxidation enzyme, DECR2, regulates lipid metabolism and promotes treatment resistance in advanced prostate cancer",
@@ -344,7 +376,7 @@
     "Nassar ZD",
     "Butler LM"
    ],
-   "cites": 27
+   "cites": 34
   },
   {
    "title": "Post-acute sequelae of SARS-CoV-2 cardiovascular symptoms are associated with trace-level cytokines that affect cardiomyocyte function",
@@ -384,7 +416,7 @@
     "Trau M",
     "Short KR"
    ],
-   "cites": 20
+   "cites": 28
   },
   {
    "title": "Spatial MS multiomics on clinical prostate cancer tissues",
@@ -401,7 +433,7 @@
     "Butler LM",
     "Trim PJ"
    ],
-   "cites": 15
+   "cites": 17
   },
   {
    "title": "A systems immunology study comparing innate and adaptive immune responses in adults to COVID-19 mRNA and adenovirus vectored vaccines",
@@ -438,7 +470,7 @@
     "Barry SE",
     "Lynn DJ"
    ],
-   "cites": 49
+   "cites": 62
   },
   {
    "title": "Autologous Faecal Microbiota Transplantation to Improve Outcomes of Haematopoietic Stem Cell Transplantation: Results of a Single-Centre Feasibility Study",
@@ -459,7 +491,7 @@
     "Ryan FJ",
     "Wardill HR"
    ],
-   "cites": 6
+   "cites": 10
   },
   {
    "title": "Engineered bacteria detect tumor DNA",
@@ -485,7 +517,7 @@
     "Worthley DL",
     "Hasty J"
    ],
-   "cites": 92
+   "cites": 103
   },
   {
    "title": "Interpersonal variability of the human gut virome confounds disease signal detection in IBD",
@@ -511,7 +543,7 @@
     "Ross RP",
     "Hill C"
    ],
-   "cites": 33
+   "cites": 39
   },
   {
    "title": "No evidence of durable trained immunity after two doses of adenovirus-vectored or mRNA COVID-19 vaccines",
@@ -535,7 +567,7 @@
     "Curtis N",
     "Lynn DJ"
    ],
-   "cites": 20
+   "cites": 23
   },
   {
    "title": "Selective Transcription Factor Blockade Reduces Human Retinal Endothelial Cell Expression of Intercellular Adhesion Molecule-1 and Leukocyte Binding",
@@ -575,7 +607,7 @@
     "Tumes DJ",
     "Lynn DJ"
    ],
-   "cites": 15
+   "cites": 14
   },
   {
    "title": "Long-term perturbation of the peripheral immune system months after SARS-CoV-2 infection",
@@ -605,7 +637,7 @@
     "Grubor-Bauk B",
     "Lynn DJ"
    ],
-   "cites": 274
+   "cites": 325
   },
   {
    "title": "Protocol to assess the impact of early-life antibiotic exposure on murine longevity",
@@ -620,7 +652,7 @@
     "Benson SC",
     "Lynn DJ"
    ],
-   "cites": 8
+   "cites": 9
   },
   {
    "title": "Protocol to colonize gnotobiotic mice in early life and assess the impact on early life immune programming",
@@ -668,7 +700,7 @@
     "Ross RP",
     "Hill C"
    ],
-   "cites": 44
+   "cites": 50
   },
   {
    "title": "Ranking microbiome variance in inflammatory bowel disease: a large longitudinal intercontinental study",
@@ -693,7 +725,7 @@
     "Shanahan F",
     "Claesson MJ"
    ],
-   "cites": 246
+   "cites": 286
   },
   {
    "title": "The composition of the gut microbiota following early-life antibiotic exposure affects host health and longevity in later life",
@@ -726,7 +758,7 @@
     "Rogers GB",
     "Lynn DJ"
    ],
-   "cites": 61
+   "cites": 67
   },
   {
    "title": "The immunotoxicity, but not anti-tumor efficacy, of anti-CD40 and anti-CD137 immunotherapies is dependent on the gut microbiota",
@@ -754,7 +786,7 @@
     "Lynn MA",
     "Lynn DJ"
    ],
-   "cites": 39
+   "cites": 44
   },
   {
    "title": "Zika Virus Infection of Human Iris Pigment Epithelial Cells",
@@ -777,7 +809,7 @@
     "Lynn DJ",
     "Smith JR"
    ],
-   "cites": 17
+   "cites": 19
   },
   {
    "title": "Autochthonous faecal viral transfer (FVT) impacts the murine microbiome after antibiotic perturbation",
@@ -795,7 +827,7 @@
     "Ross RP",
     "Hill C"
    ],
-   "cites": 95
+   "cites": 103
   },
   {
    "title": "Colonic microbiota is associated with inflammation and host epigenomic alterations in inflammatory bowel disease",
@@ -831,7 +863,7 @@
     "Shanahan F",
     "Claesson MJ"
    ],
-   "cites": 288
+   "cites": 330
   },
   {
    "title": "Application of machine learning techniques for creating urban microbial fingerprints",
@@ -842,7 +874,7 @@
    "authors": [
     "Ryan FJ"
    ],
-   "cites": 45
+   "cites": 49
   },
   {
    "title": "Changes in the Composition of the Gut Microbiota and the Blood Transcriptome in Preterm Infants at Less than 29 Weeks Gestation Diagnosed with Bronchopulmonary Dysplasia",
@@ -867,7 +899,7 @@
     "Rogers GB",
     "Lynn DJ"
    ],
-   "cites": 40
+   "cites": 48
   },
   {
    "title": "Choice of assembly software has a critical impact on virome characterisation",
@@ -882,7 +914,7 @@
     "Ross RP",
     "Hill C"
    ],
-   "cites": 156
+   "cites": 162
   },
   {
    "title": "Differential gene expression in the mesocorticolimbic system of innately high- and low-impulsive rats",
@@ -901,7 +933,7 @@
     "Dinan TG",
     "Cryan JF"
    ],
-   "cites": 12
+   "cites": 13
   },
   {
    "title": "Host Microbiota Regulates Central Nervous System Serotonin Receptor 2C Editing in Rodents",
@@ -922,7 +954,7 @@
     "Cryan JF",
     "Schellekens H"
    ],
-   "cites": 13
+   "cites": 17
   },
   {
    "title": "Short-term consumption of a high-fat diet increases host susceptibility to Listeria monocytogenes infection",
@@ -944,7 +976,7 @@
     "Hill C",
     "Gahan CGM"
    ],
-   "cites": 86
+   "cites": 97
   },
   {
    "title": "The Human Gut Virome Is Highly Diverse, Stable, and Individual Specific",
@@ -968,7 +1000,7 @@
     "Ross RP",
     "Hill C"
    ],
-   "cites": 737
+   "cites": 816
   },
   {
    "title": "Whole-Virome Analysis Sheds Light on Viral Dark Matter in Inflammatory Bowel Disease",
@@ -989,7 +1021,7 @@
     "Ross RP",
     "Hill C"
    ],
-   "cites": 454
+   "cites": 499
   },
   {
    "title": "Biology and Taxonomy of crAss-like Bacteriophages, the Most Abundant Virus in the Human Gut",
@@ -1009,7 +1041,7 @@
     "Ross RP",
     "Hill C"
    ],
-   "cites": 315
+   "cites": 331
   },
   {
    "title": "Long-term colonisation with donor bacteriophages following successful faecal microbial transplantation",
@@ -1028,7 +1060,7 @@
     "Satokari R",
     "Hill C"
    ],
-   "cites": 162
+   "cites": 169
   },
   {
    "title": "Reproducible protocols for metagenomic analysis of human faecal phageomes",
@@ -1051,7 +1083,7 @@
     "Ross RP",
     "Hill C"
    ],
-   "cites": 200
+   "cites": 220
   },
   {
    "title": "Social interaction-induced activation of RNA splicing in the amygdala of microbiome-deficient mice",
@@ -1071,7 +1103,7 @@
     "Dinan TG",
     "Cryan JF"
    ],
-   "cites": 106
+   "cites": 105
   },
   {
    "title": "Viral Dark Matter in the Gut Virome of Elderly Humans",
@@ -1107,7 +1139,7 @@
     "Ross PR",
     "Hill C"
    ],
-   "cites": 129
+   "cites": 148
   },
   {
    "title": "Tumour-associated and non-tumour-associated microbiota in colorectal cancer",
@@ -1126,7 +1158,7 @@
     "Shanahan F",
     "O'Toole PW"
    ],
-   "cites": 804
+   "cites": 898
   },
   {
    "title": "Regulation of prefrontal cortex myelination by the microbiota",
@@ -1144,7 +1176,7 @@
     "Clarke G",
     "Cryan JF"
    ],
-   "cites": 635
+   "cites": 679
   },
   {
    "title": "Microbes & neurodevelopment – Absence of microbiota during early life increases activity-related transcriptional pathways in the amygdala",
@@ -1162,7 +1194,7 @@
     "Dinan TG",
     "Cryan JF"
    ],
-   "cites": 233
+   "cites": 258
   },
   {
    "title": "SPINGO: a rapid species-classifier for microbial amplicon sequences",
@@ -1176,7 +1208,7 @@
     "Jeffery IB",
     "Claesson MJ"
    ],
-   "cites": 160
+   "cites": 170
   }
  ]
 }

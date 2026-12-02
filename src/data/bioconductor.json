@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-11-01",
+ "retrieved": "2026-12-02",
  "package": "TaxSEA",
  "years": {
   "2025": {
@@ -7,8 +7,8 @@
    "downloads": 2298
   },
   "2026": {
-   "distinct_ips": 4867,
-   "downloads": 9017
+   "distinct_ips": 5106,
+   "downloads": 9387
   }
  }
 }
